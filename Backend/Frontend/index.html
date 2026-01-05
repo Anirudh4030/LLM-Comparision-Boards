@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>LLM Comparison Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>LLM Comparison Dashboard</h1>
+    <textarea id="prompt" placeholder="Enter your prompt here..."></textarea>
+    <button onclick="Compare()">Compare Models</button>
+<div class="results">
+    <h3>OpenAI</h3><pre id="openai"></pre>
+</div>
+<div>
+    <h3>Claude</h3><pre id="claude"></pre>
+</div>
+<div>
+    <h3>Gemini</h3><pre id="gemini"></pre>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
